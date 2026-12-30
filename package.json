@@ -1,0 +1,26 @@
+{
+  "name": "web-automation-ref",
+  "version": "1.0.0",
+  "description": "Reference Web UI automation framework: Playwright Test + TypeScript + Bun",
+  "private": true,
+  "scripts": {
+    "test": "bunx playwright test",
+    "test:ui": "bunx playwright test --ui",
+    "test:headed": "bunx playwright test --headed",
+    "test:debug": "bunx playwright test --debug",
+    "test:chromium": "bunx playwright test --project=chromium",
+    "test:firefox": "bunx playwright test --project=firefox",
+    "test:webkit": "bunx playwright test --project=webkit",
+    "test:smoke": "bunx playwright test --project=chromium --grep @smoke",
+    "test:list": "bunx playwright test --list",
+    "test:report": "bunx playwright show-report",
+    "test:failed": "bunx playwright test --last-failed",
+    "browsers:install": "bunx playwright install chromium firefox webkit",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

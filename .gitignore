@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Generated output
+test-results/
+playwright-report/
+blob-report/
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Saved browser sessions
+.auth/
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
